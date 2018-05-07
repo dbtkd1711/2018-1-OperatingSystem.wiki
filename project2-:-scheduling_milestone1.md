@@ -37,4 +37,4 @@ ___
 * If `stride_scheduler()` is choosed by `scheduler()` -> `stride_scheduler()` schedules the processes which are in the stride mode(processes which called `cpu_share()`).
 
 ## Milestone2(Implementation, result&analyzing, limitations)
-* <https://hconnect.hanyang.ac.kr/2018_ELE3021_12783/2018_ELE3021_2014004866/wikis/project2-:-scheduling_milestone2>
+* <https://github.com/dbtkd1711/2018-1-OperatingSystem/wiki/project2-:-scheduling_milestone2>
