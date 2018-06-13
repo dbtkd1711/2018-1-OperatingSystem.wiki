@@ -51,7 +51,7 @@ And its original mthread will work as a wthread from now on.(by changing its is_
 * Allocate 63 more userstacks for wthreads. wthreads will find its own stack using its tid.(sz = curproc->usz + (uint)(2xPGSIZEx(np->tid)) in `thread_create()`)
 * Figure below shows the result of exec and sbrk.
 
-![memory_figure](/uploads/6c35f9d4fd53a66f67d94433e5858ca0/memory_figure.png)
+![](D:\유상_y2\3-1\operating system\과제)
 
 #### wait
 Wait for a child LWP to exit and return its pid. Clean up all wthreads whose parent is curproc(which called wait()). Return -1 If this process has no children.
