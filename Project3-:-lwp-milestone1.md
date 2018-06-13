@@ -44,4 +44,4 @@ Waits the thread specified by the first agrument to terminate. Then cleans up th
 Gets return value of thread, then passes it to `thread_join()`
 
 ## Milestone2(Implementation, result&analyzing, corner cases, limitation)
-* <https://hconnect.hanyang.ac.kr/2018_ELE3021_12783/2018_ELE3021_2014004866/wikis/project3-:-lwp-milestone2>
+* https://github.com/dbtkd1711/2018-1-OperatingSystem/wiki/Project3-:-lwp-milestone2
